@@ -1,0 +1,379 @@
+Unity Editor version:    6000.6.7f1 (b22767f04f04)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              YES
+System name:             Linux
+Distro version:          #30-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 18:22:54 UTC 2026
+Kernel version:          7.0.0-30-generic
+Architecture:            x86_64
+Window Protocol:         Wayland (XWayland)
+Available memory:        7954 MB
+Date:                    2026-11-25T20:07:45Z
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 154833)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 154835)
+VBCSCompiler prewarm took 17.18 ms
+Initialize udev device monitor.
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-farzad" at "2026-11-25T20:07:45.216027Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+
+COMMAND LINE ARGUMENTS:
+/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Unity
+-batchmode
+-nographics
+-quit
+-projectPath
+/home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging
+-logFile
+/home/farzad/PrimeCode Projects/Games/jump-quest/game/qa-reopen.log
+Successfully changed project path to: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging
+/home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [130319869758464]  Target information:
+
+Player connection [130319869758464]  * "[IP] 192.168.235.128 [Port] 55504 [Flags] 2 [Guid] 3115130374 [EditorId] 3115130374 [Version] 1048832 [Id] LinuxEditor(16,192.168.235.128) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [130319869758464] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [130319869758464] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              120fb9646f574582988acf003c6f5be4
+  Correlation Id:          925c5a737f36d80e509105c001d98c60
+  External correlation Id: 1389095368099680504
+  Machine Id:              FNeqWtOzALjSA6vyzLc/zjBERn4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-farzad" (connect: 0.00s, validation: 0.15s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-farzad-notifications" at "2026-11-25T20:07:45.362477Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 9072468227769-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.04
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.20s
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 656368313dcfdf038917cebb8a186306
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052624
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+[Package Manager] Connected to IPC stream "Upm-154764" after 0.4 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - /home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Tools/Unity.DataStore 
+Unity Data Store artifact dir = Library/DataStore, working dir = /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-stagingUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = '/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = '/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56764
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.005378 seconds.
+Native extension for LinuxStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Licensing::Client] Successfully resolved entitlement details
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in 19.666 seconds
+Domain Reload Profiling: 20681ms
+	BeginReloadAssembly (299ms)
+		CreateAndSetChildDomain (7ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (122ms)
+	LoadAllAssembliesAndSetupDomain (559ms)
+		LoadAssemblies (294ms)
+		TypeCache.Refresh (377ms)
+			TypeCache.ScanAssembly (347ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (19668ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (167ms)
+			ProcessInitializeOnLoadAttributes (142ms)
+			ProcessInitializeOnLoadMethodAttributes (19046ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 79 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@16.0.1 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.animation@899988b542b9)
+    com.unity.2d.aseprite@6.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.psdimporter@15.0.1 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.psdimporter@e02a9153d8d9)
+    com.unity.2d.spriteshape@16.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.1 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.tilemap.extras@9446f3c60919)
+    com.unity.2d.tooling@4.0.1 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.tooling@4e93af4036ee)
+    com.unity.ai.navigation@2.0.16 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.ai.navigation@d0cf77b009bb)
+    com.unity.analytics@3.8.2 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.analytics@c9d14a6bdec6)
+    com.unity.collab-proxy@2.13.6 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.26 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.1 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.inputsystem@2436e68c60c4)
+    com.unity.learn.iet-framework@6.0.7 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.learn.iet-framework@96330db47073)
+    com.unity.purchasing@4.15.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.purchasing@ffbc76639aab)
+    com.unity.visualscripting@1.9.12 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.visualscripting@4edfcc09512f)
+    com.unity.xr.legacyinputhelpers@3.0.1 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.xr.legacyinputhelpers@3f62d634f63b)
+    com.unity.services.core@1.18.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.services.core@3464cb68d709)
+    com.unity.settings-manager@2.1.1 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.settings-manager@0b8638c5ce86)
+    com.unity.services.analytics@6.3.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.services.analytics@cde4e6cf92f9)
+    com.unity.2d.common@15.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.common@b779c433ed47)
+    com.unity.searcher@4.9.5 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.nuget.mono-cecil@1.11.6 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.sprite@7af11878b137)
+    com.unity.2d.tilemap@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.2d.tilemap@4c6661b4631a)
+    com.unity.multiplayer.center@2.1.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.multiplayer.center@cfc2fabe6f69)
+    com.unity.render-pipelines.universal@17.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.render-pipelines.universal@0cb509d4bb56)
+    com.unity.test-framework@1.8.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.test-framework@ba1d06c8c02f)
+    com.unity.timeline@6.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.timeline@f3a8302995bc)
+    com.unity.ugui@2.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.ugui@15028943c3a6)
+    com.unity.modules.accessibility@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.ext.nunit@508b95ff9afe)
+    com.unity.render-pipelines.core@17.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.render-pipelines.core@37758924e79c)
+    com.unity.shadergraph@17.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.shadergraph@5a79f5f46f0b)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.render-pipelines.universal-config@b1357eef5cd3)
+    com.unity.editorcoroutines@6.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.editorcoroutines@af8abaa9a9d2)
+    com.unity.mathematics@1.4.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.mathematics@9c2fa23d2d82)
+    com.unity.collections@6.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.collections@9e37b6853312)
+    com.unity.graph-authoring@1.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.graph-authoring@f8926ccf2c8f)
+    com.unity.burst@2.0.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.burst@c3ed5b778d56)
+    com.unity.test-framework.performance@6.6.0 (location: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Library/PackageCache/com.unity.test-framework.performance@7f00aa7e703f)
+[Package Manager] com.unity.analytics is deprecated: This package is deprecated and won't be compatible with future Unity versions. It will only receive critical updates, with no new features or bug fixes. Migrate to Unity Analytics: https://docs.unity.com/en-us/analytics
+[Package Manager] com.unity.purchasing@4.15.0 is deprecated: Unity IAP 4 is unsupported as of June 8, 2026. IAP 5 is the supported version going forward.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+Starting: /home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Tools/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/2400b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging
+DisplayProgressbar: Compiling Scripts
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.ComponentModel.Composition.dll" in favor of "/home/farzad/Unity/Hub/Editor/6000.6.7f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s793ms
+[1130/1551  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.75 seconds), 1 items updated, 1551 evaluated
+AssetDatabase: script compilation time: 1.818097s
+Total cache size 80871144
+Total cache size after purge 80871144, took 00:00:00.2696827
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 14.11 ms, found 1 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 2.07 ms, found 1 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.571 seconds
+Domain Reload Profiling: 4568ms
+	BeginReloadAssembly (336ms)
+		DisableScriptedObjects (29ms)
+		CreateAndSetChildDomain (92ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (85ms)
+	LoadAllAssembliesAndSetupDomain (1544ms)
+		LoadAssemblies (881ms)
+		TypeCache.Refresh (352ms)
+			TypeCache.ScanAssembly (319ms)
+		AnalyzeDomain (191ms)
+			BuildScriptInfoCaches (176ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (2572ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (220ms)
+			ProcessInitializeOnLoadAttributes (541ms)
+			ProcessInitializeOnLoadMethodAttributes (1085ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (7ms)
+		AwakeInstancesAfterBackupRestoration (39ms)
+Starting new worker id: 0 with log in /home/farzad/PrimeCode Projects/Games/jump-quest/game/.jump-quest-2d-staging/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=43c6bbdc681c0453cb02fe38810bf661): Total: 9.380 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=5051 ms
+		Asset DB Callback time: managed=244 ms, native=13 ms
+		Scripting: domain reloads=1, domain reload time=2137 ms, compile time=1821 ms, other=111 ms
+		Project Asset Count: scripts=1995, non-scripts=3542
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 1
+	InvokePackagesCallback: 14.026ms
+	ApplyChangesToAssetFolders: 0.858ms
+	Scan: 1392.664ms
+	Collect global state as custom dependencies: 30.339ms
+	CategorizeScriptCompilationAssets: 80.009ms
+	ProcessAssetsWithTransientArtifactChanges: 186.150ms
+	CategorizeAssets: 154.606ms
+	CompileScripts: 1821.455ms
+	ImportOutOfDateAssets: 2870.695ms (2631.257ms without children)
+		UnloadImportedAssets: 5.408ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 4.070ms
+		ImportSchedulerStart: 229.895ms
+	PostProcessAllAssets: 244.347ms
+		MonoPostProcessAllAssets: 244.233ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 65.032ms
+			SyncVS.PostprocessSyncProject 53.374ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 15.257ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 8.453ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 8.020ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 6.200ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.788ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.706ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.475ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.468ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.463ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.408ms
+	UnloadStreamsBegin: 2.264ms
+	PersistCurrentRevisions: 1.213ms
+	GenerateScriptTypeHashes: 3.807ms
+	GenerateScriptTypeSerializationHashes: 6.941ms
+	Untracked: 2578.100ms
+
+Application.AssetDatabase Initial Refresh End
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Scanning for USB devices : 15.025ms
+Initializing Unity extensions:
+UpdateMenuTitleForLanguage: 10
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-2D_URP
+Worker ready: AssetImportWorkerHW0 0
+Unloading 71 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8567 unused Assets / (4.0 MB). Loaded Objects now: 9522.
+Memory consumption went from 243.6 MB to 239.6 MB.
+Total: 195.715713 ms (FindLiveObjects: 1.548664 ms CreateObjectMapping: 9.982999 ms MarkObjects: 159.094836 ms  DeleteObjects: 24.794857 ms)
+
+Batchmode quit successfully invoked - shutting down!
+Curl error 42: Callback aborted
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-farzad-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-farzad channel disconnected successfully.
+Shut down UDS service system complete
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+debugger-agent: Unable to listen on 50
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown

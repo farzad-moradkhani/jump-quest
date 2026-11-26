@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------------------
+# Jump Quest — Git ignore rules
+#
+# Excludes Unity-generated files/directories, IDE-generated files, and
+# licensing-restricted third-party assets. Source assets (Assets/, Packages/,
+# ProjectSettings/) and their .meta files ARE committed.
+# ---------------------------------------------------------------------------
+
+# --- Unity generated ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+ExportedObj/
+
+# --- Unity / IDE generated solution & project files ---
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- Build outputs ---
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+sysinfo.txt
+
+# --- IDEs / editors ---
+.vscode/
+.idea/
+.vs/
+.consulo/
+*.swp
+
+# --- Python caches (skill tooling) ---
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+
+# --- Licensing-restricted third-party assets (do not commit until cleared) ---
+# Chibi character sprite sheet: provenance/license unverified (see docs/REQUIREMENTS.md).
+assets/references/characters/Free-Seer-Chibi-Character-Sprites-720x480.png
